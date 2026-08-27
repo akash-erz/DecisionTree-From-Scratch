@@ -372,26 +372,8 @@ reproducible when run with the same software/data environment.
 9.  A depth-limited Gini tree provided the selected final model with a
     test accuracy of **84.26%**.
 
-## Team Members
-
--   **2611AI13** --- Core `CustomDecisionTree` implementation, recursive
-    tree construction, categorical/numerical splitting, Gini, Entropy,
-    and deterministic tie-breaking.
--   **2611AI07** --- Experimental analysis, Gain Ratio,
-    Misclassification Error, threshold evaluation, categorical partition
-    analysis, UniqueID experiment, redundant-feature analysis, depth and
-    noise experiments.
--   **2611AI08** --- Data preprocessing, EDA, dataset preparation, final
-    evaluation, confusion matrix, metrics, report organization, and
-    documentation.
-
-## Report
-
-The detailed project report contains the mathematical formulation,
-experimental results, analysis, figures, and final evaluation.
 
 ## License
 
 This project was developed as an academic machine learning assignment.
-If you publish it publicly, add the license required by your course or
-institution.
+
